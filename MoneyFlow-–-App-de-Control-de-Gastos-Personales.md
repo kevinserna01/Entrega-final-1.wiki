@@ -59,7 +59,7 @@ Diseñar y desarrollar una aplicación móvil que permita gestionar ingresos, ga
 14. Como usuario, quiero editar mi información personal y mis preferencias.  
 15. Como usuario, quiero cerrar sesión de forma segura.  
 
-![Mockup MoneyFlowv "https://polar-closed-47107579.figma.site/"
+![Mockup MoneyFlowv https://polar-closed-47107579.figma.site/
 
 (Los mockups fueron realizados con un enfoque web, con el fin de adaptar el diseño a móvil) 
 
