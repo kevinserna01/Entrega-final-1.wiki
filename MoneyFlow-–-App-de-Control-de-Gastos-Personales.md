@@ -64,7 +64,7 @@ Diseñar y desarrollar una aplicación móvil que permita gestionar ingresos, ga
 (Los mockups fueron realizados con un enfoque web, con el fin de adaptar el diseño a móvil) 
 
 
-| Integrante                 | Id     |
+| Integrantes                 | Id     |
 |-------------|--------------------   |
 | Kevin Fernando Serna Goyes | 406954 |
 | Johan Stiven Sinisterra    | 407388 |
